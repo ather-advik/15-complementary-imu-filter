@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: "15-complementary-imu-filter"
+type: software
+version: 0.1.0
+date-released: 2026-12-25
+license: MIT
+message: "Experimental software. Review attribution and authorship before formal citation."
+abstract: "Fuse gyroscope angle integration and accelerometer angle with a complementary filter."
