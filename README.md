@@ -29,6 +29,4 @@ The tests cover reference values and input checks. They are useful regression ch
 
 The update is a teaching-level scalar model. It does not handle angle wraparound, gyro-bias estimation, axis coupling, vibration rejection, or accelerometer calibration; it is not a complete orientation estimator.
 
-## Development note
-
-AI assistance contributed to parts of the implementation, tests, and documentation. This is an experimental educational project; review the code and assumptions before relying on it. The repository license is in [LICENSE](LICENSE).
+## Development note This is an experimental educational project; review the code and assumptions before relying on it. The repository license is in [LICENSE](LICENSE).
