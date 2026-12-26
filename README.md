@@ -12,7 +12,7 @@ From the repository root in PowerShell:
 
 ```powershell
 $env:PYTHONPATH = "src"
-py -m complementary_imu_filter "{"previous_deg":10,"gyro_rate_dps":2,"accel_angle_deg":12,"dt_s":0.5,"alpha":0.98}"
+py -m complementary_imu_filter '{"previous_deg":10,"gyro_rate_dps":2,"accel_angle_deg":12,"dt_s":0.5,"alpha":0.98}'
 ```
 
 The example is a reference calculation, not a measurement. The public function can also be imported directly from the package shown in `src/`.
